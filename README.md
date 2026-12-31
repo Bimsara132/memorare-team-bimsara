@@ -2,7 +2,7 @@
 
 <h2 align="center">
   <a href="https://memorare.ai/team">
-    <img width="50%" src="images/memorare-logo-wordmark.png" alt="memorare team" />
+    <img width="50%" src="images/memorare-team-wordmark.png" alt="memorare team" />
   </a>
 </h2>
 
@@ -35,9 +35,7 @@
 > open https://memorare.ai/team
 > ```
 
-<p align="center">
-  <img src="https://memorare.ai/memorare-logo-full.png" alt="memorare team — live visual workspace" width="78%" />
-</p>
+![memorare team — choose your team template, gallery, and agents](.github/assets/memorare-team-dashboard.png)
 
 ---
 
@@ -83,7 +81,7 @@ Learn more on **[memorare.ai/team](https://memorare.ai/team)** and the broader *
 ## Security and sandboxing
 
 <p align="center">
-  <img src="images/memorareailogo.png" alt="memorare ai" width="35%" />
+  <img src="images/memorare-team-wordmark.png" alt="memorare team" width="35%" />
 </p>
 
 Team runs inside a **sandbox** and **scans commands** before they execute—these protections are built in, not bolted on per workflow.
