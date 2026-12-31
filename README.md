@@ -161,7 +161,7 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
         <a href="https://team.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://team.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
+        <a href="https://lms.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
         <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Contact us</a>
@@ -176,22 +176,6 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
 
 ---
 
-## FAQ
-
-**What is memorare Team?**  
-Team lets you run **teams of persistent agents**—optimized for AI agentic work so universities, K-12 schools, and training businesses can grow with always-on automation.
-
-**Who is Team for?**  
-Universities, K-12 schools, and training businesses that want a **secure, vendor-agnostic** platform for coordinated agent work.
-
-**Which chat apps does Team support?**  
-**Telegram** and **Discord** are built in; Team also connects to WhatsApp, Slack, Teams, LINE, and more.
-
-**How does security work?**  
-Team runs inside a **sandbox** and **scans commands** before execution—built in for every workflow.
-
----
-
 ## 👪 Community & contact
 
 Questions about pilots, enterprise, or partnerships — **[Contact](https://memorare.ai/contact)** or visit **[memorare.ai](https://memorare.ai/)**.
@@ -200,9 +184,9 @@ Questions about pilots, enterprise, or partnerships — **[Contact](https://memo
 
 <p align="center">
   © 2026 <a href="https://memorare.ai/">memorare.ai</a> — 845 Third Avenue, 6th Fl, New York, NY 10022 — Made in U.S.A.<br />
-  <a href="https://memorare.ai/">Terms of Use</a> ·
-  <a href="https://memorare.ai/">Privacy Policy</a> ·
-  <a href="https://memorare.ai/">About</a> ·
+  <a href="https://team.memorare.ai/">Terms of Use</a> ·
+  <a href="https://team.memorare.ai/">Privacy Policy</a> ·
+  <a href="https://team.memorare.ai/">About</a> ·
   <a href="https://memorare.ai/contact">Contact</a><br /><br />
   <a href="https://team.memorare.ai/">Explore memorare team</a> ·
   <a href="https://team.memorare.ai/#pricing">Pricing &amp; plans</a> ·
