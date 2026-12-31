@@ -1,15 +1,19 @@
 <a name="readme-top"></a>
 
 <h2 align="center">
-  <img width="50%" src="images/memorare-team-wordmark.png" alt="memorare team" />
+  <a href="https://team.memorare.ai/">
+    <img width="50%" src="images/memorare-team-wordmark.png" alt="memorare team" />
+  </a>
 </h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-memorare%20team-38A1E5?style=flat-square" alt="Platform" />
+  <a href="https://team.memorare.ai/" target="_blank">
+    <img src="https://img.shields.io/badge/platform-team.memorare.ai-38A1E5?style=flat-square" alt="Platform" />
+  </a>
   <a href="https://memorare.ai/" target="_blank">
     <img src="https://img.shields.io/badge/website-memorare.ai-4F8DF8?style=flat-square" alt="Website" />
   </a>
-  <a href="#pricing">
+  <a href="https://team.memorare.ai/#pricing" target="_blank">
     <img src="https://img.shields.io/badge/Pricing%20%26%20plans-view-6D8BFF?style=flat-square" alt="Pricing and plans" />
   </a>
 </p>
@@ -17,13 +21,19 @@
 <h1 align="center">Run Teams of Persistent Agents</h1>
 
 <p align="center">
-  <a href="#readme-top" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore memorare team</a>
-  <a href="#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
+  <a href="https://team.memorare.ai/" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Explore memorare team</a>
+  <a href="https://team.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">Pricing &amp; plans</a>
 </p>
 
 > Grow your university, K-12 school, or training business. Run a secure, vendor-agnostic platform at the best price. Optimized for AI agentic work. Built-in Telegram and Discord, too.
 
-**memorare team** from **[memorare.ai](https://memorare.ai/)** — teams of **persistent agents** that keep working 24×7, with a live visual workspace on Mac, iPhone, and Android.
+**[memorare team](https://team.memorare.ai/)** from **[memorare.ai](https://memorare.ai/)** — teams of **persistent agents** that keep working 24×7, with a live visual workspace on Mac, iPhone, and Android.
+
+> [!TIP]
+> Try it in the browser — no install required:
+> ```
+> open https://team.memorare.ai/
+> ```
 
 ![memorare team — choose your team template, gallery, and agents](.github/assets/memorare-team-dashboard.png)
 
@@ -54,17 +64,9 @@ Watch teams operate in a **live visual canvas** on desktop and mobile while comm
 - **🧩 TeamHub skills:** Browser automation, scheduled workflows, code tasks, voice commands.
 - **📱 Devices:** Mac, iPhone, and Android — live visual workspace.
 - **🛡️ Built-in security:** Sandbox execution and command scanning by default.
-- **💳 Billing:** Shared **memorare wallet** across memorare apps — **[Pricing & plans](#pricing)**.
+- **💳 Billing:** Shared **memorare wallet** across memorare apps — **[Pricing & plans](https://team.memorare.ai/#pricing)**.
 
-Learn more about **memorare team** and the broader **[memorare.ai](https://memorare.ai/)** ecosystem.
-
-## What's included
-
-- **Persistent agent teams** — Always-on automation for universities, K-12, and training businesses.
-- **Secure and vendor-agnostic** — Flexible deployment without locking your institution in.
-- **TeamHub skills** — Browser automation, scheduled workflows, code tasks, and voice commands.
-- **Chat apps** — Telegram and Discord built in; WhatsApp, Slack, Teams, LINE, and more as you expand.
-- **Live visual workspace** — Watch teams work in a visual canvas on **Mac**, **iPhone**, and **Android**.
+Learn more on **[team.memorare.ai](https://team.memorare.ai/)** and the broader **[memorare.ai](https://memorare.ai/)** ecosystem.
 
 ---
 
@@ -82,7 +84,7 @@ Grow on a **vendor-agnostic** platform: deploy with flexibility while staying op
 
 ## Access memorare team
 
-- **Web** — memorare team (hosted SaaS)
+- **Web** — Full memorare team at **[team.memorare.ai](https://team.memorare.ai/)**
 - **Devices** — Mac, iPhone, and Android visual workspace
 - **Channels** — Telegram, Discord, and expanding chat integrations
 
@@ -97,14 +99,14 @@ Grow on a **vendor-agnostic** platform: deploy with flexibility while staying op
 
 #### Hosted memorare team
 
-Use **hosted memorare team** — start with Free exploration and scale with subscription or credits.
+The full product on **team.memorare.ai** — start with Free exploration and scale with subscription or credits.
 
 #### Enterprise
 
 Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise** below and **[contact](https://memorare.ai/contact)**.
 
 > [!TIP]  
-> **Try memorare team for free** — full platform exploration on the Free tier (see **Pricing & plans** below).
+> **Try memorare team for free** — visit **[team.memorare.ai](https://team.memorare.ai/)** for full access on the Free tier.
 
 ---
 
@@ -113,7 +115,8 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
 ## 💳 Pricing & plans
 
 <p align="center" style="color:#616a76;">
-  <strong style="color:#0058cc;">Start building with memorare team</strong>
+  <strong style="color:#0058cc;">Start building with memorare team</strong><br />
+  <a href="https://team.memorare.ai/#pricing" style="color:#0058cc;">team.memorare.ai/#pricing</a>
 </p>
 
 <table align="center" cellpadding="14" cellspacing="0" style="border-collapse:collapse; max-width:980px; width:100%;">
@@ -152,13 +155,13 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
     </tr>
     <tr style="background:#f5f8ff;">
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
+        <a href="https://team.memorare.ai/" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#3b82f6;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border:1px solid #dce8ff;">Try for free</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
+        <a href="https://team.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Upgrade plan</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
-        <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
+        <a href="https://team.memorare.ai/#pricing" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Buy credits</a>
       </td>
       <td align="center" style="border:1px solid #e5e7eb; padding:16px 12px;">
         <a href="https://memorare.ai/contact" style="display:block;width:88%;max-width:190px;margin:0 auto;padding:13px 12px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;line-height:1;text-align:center;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;box-sizing:border-box;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);border:0;">Contact us</a>
@@ -168,7 +171,7 @@ Full source, on-premise or air-gapped pilots, and any LLM — see **Enterprise**
 </table>
 
 <p align="center">
-  <a href="#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View pricing in this README</a>
+  <a href="https://team.memorare.ai/#pricing" style="display:inline-block;margin:4px 6px;padding:13px 22px;border-radius:10px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;font-family:Inter,Segoe UI,sans-serif;background:linear-gradient(90deg,#3b82f6 0%,#4f8df8 42%,#6d8bff 100%);">View all pricing on platform</a>
 </p>
 
 ---
@@ -201,7 +204,7 @@ Questions about pilots, enterprise, or partnerships — **[Contact](https://memo
   <a href="https://memorare.ai/">Privacy Policy</a> ·
   <a href="https://memorare.ai/">About</a> ·
   <a href="https://memorare.ai/contact">Contact</a><br /><br />
-  <a href="#readme-top">Explore memorare team</a> ·
-  <a href="#pricing">Pricing &amp; plans</a> ·
+  <a href="https://team.memorare.ai/">Explore memorare team</a> ·
+  <a href="https://team.memorare.ai/#pricing">Pricing &amp; plans</a> ·
   <a href="#readme-top">Back to top ↑</a>
 </p>
